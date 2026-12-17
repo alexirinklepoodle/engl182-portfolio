@@ -1,0 +1,1 @@
+I, Alexis Ma, do not give consent for my ENGL 182 portfolio submitted during Autumn Quarter of 2026 to be used for instructional training or modeling. I understand that granting or not granting this release will not affect my grade in this course.
