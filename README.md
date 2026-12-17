@@ -17,7 +17,7 @@ npm run dev
 npm run build
 ```
 
-The static site is written to `dist/`. `base` is `./`, so the build can be hosted at a domain root or as a GitHub Pages project site.
+The static site is written to `dist/`. `base` is `/engl182-portfolio/`, which matches the GitHub Pages project URL. Pushes to `main` deploy through `.github/workflows/deploy.yml`.
 
 ## Writing
 
